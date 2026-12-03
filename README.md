@@ -74,3 +74,55 @@ Raw photos, audio recordings, videos, processed media, model weights, vector fil
 - Design and test cross-modal result fusion (especially CLIP versus CLAP).
 - Create the user-facing application and evaluate retrieval quality.
 - Submit the final PDF report and GitHub repository link.
+
+  
+## Multimodal Search Application
+
+The project includes a local web application built with Streamlit. It provides three search options:
+
+- Text search: retrieves related text documents, photographs, video frames, and bird recordings.
+- Image search: retrieves similar photographs, related texts, and video frames.
+- Audio search: retrieves similar bird recordings.
+
+The application uses CLIP for text, image, and video retrieval, and CLAP for audio retrieval. Embeddings are indexed in ChromaDB using cosine similarity and HNSW.
+
+### Dataset and Indexing
+
+- 6 bird species
+- 12 original text documents
+- 6 photographs
+- 6 audio recordings
+- 6 videos
+- 43 CLIP embeddings
+- 9 CLAP embeddings
+
+### Running the Application
+
+Install dependencies:
+
+```bash
+pip install -r requirements.txt
+```
+
+Launch the application:
+
+```bash
+python -m streamlit run streamlit_app.py
+```
+
+The application requires the locally generated dataset and ChromaDB index in the `data` directory. Large media files, embeddings, and the local database are not included in this GitHub repository.
+
+### Preliminary Testing
+
+The application has been tested with text queries, new bird photographs, and new audio recordings.
+
+A new European robin photograph successfully retrieved the correct species as the top image, text, and video result.
+
+A 15-second common blackbird recording retrieved two common blackbird segments as the top results.
+
+### Limitations
+
+The dataset is small, with only six species. Search accuracy has not yet been evaluated through a large benchmark.
+
+Audio retrieval can be sensitive to recording length. CLIP and CLAP use different embedding spaces, so their similarity scores should not be compared directly.
+
