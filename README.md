@@ -107,7 +107,7 @@ pip install -r requirements.txt
 Launch the application:
 
 ```bash
-python -m streamlit run streamlit_app.py
+python -m streamlit run streamlit_app_v3.py
 ```
 
 The application requires the locally generated dataset and ChromaDB index in the `data` directory. Large media files, embeddings, and the local database are not included in this GitHub repository.
@@ -125,4 +125,37 @@ A 15-second common blackbird recording retrieved two common blackbird segments a
 The dataset is small, with only six species. Search accuracy has not yet been evaluated through a large benchmark.
 
 Audio retrieval can be sensitive to recording length. CLIP and CLAP use different embedding spaces, so their similarity scores should not be compared directly.
+
+
+## File Upload and Indexing
+
+The final version of the Streamlit app also allows users to add new files to the vector database.
+
+I tested the upload feature with four different file types:
+
+- Text: a new document about a European robin.
+- Image: a new European robin photograph.
+- Audio: a 15-second common blackbird recording.
+- Video: a European robin video.
+
+The application processed these files, generated embeddings, and added them to ChromaDB. I also checked that the new text document could be found through a search.
+
+The original database contained 52 records (43 CLIP and 9 CLAP). After these four upload tests, my local database contained 56 records (46 CLIP and 10 CLAP).
+
+## Cross-Modal Retrieval
+
+CLIP is used for text, images, and video frames, while CLAP is used for audio.
+
+I also added a feature that connects results from the two collections using species metadata. For example, an image search can show related bird recordings, and an audio search can show related photographs, texts, and videos.
+
+This is a metadata-based connection. CLIP and CLAP embeddings are not stored in a single shared vector space.
+
+## Evaluation Notes
+
+The initial 28 evaluation checks were performed before the four new files were added, using the original 52 records.
+
+These results should be considered exploratory because the dataset is small and some queries are similar to the source documents.
+
+The local ChromaDB index and large multimedia files are not included in this repository. Running the application requires preparing the dataset and building the index first.
+
 
