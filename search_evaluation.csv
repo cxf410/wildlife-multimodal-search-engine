@@ -1,0 +1,29 @@
+﻿test_id,input_modality,retrieved_modality,expected_species,query_description,top1_species,top1_similarity,top1_correct,expected_in_top3,top3_species,top3_similarities
+visual_text_01,text,text,european_robin,a small round songbird with an orange red face and chest,european_robin,0.671,1,1,european_robin | european_robin | common_cuckoo,0.671 | 0.639 | 0.635
+visual_text_01,text,image,european_robin,a small round songbird with an orange red face and chest,red_winged_blackbird,0.329,0,1,red_winged_blackbird | european_robin | common_blackbird,0.329 | 0.295 | 0.282
+visual_text_01,text,video,european_robin,a small round songbird with an orange red face and chest,red_winged_blackbird,0.305,0,1,red_winged_blackbird | red_winged_blackbird | european_robin,0.305 | 0.292 | 0.278
+visual_text_02,text,text,common_blackbird,a dark bird with a bright yellow beak perched on a branch,common_blackbird,0.621,1,1,common_blackbird | eurasian_blue_tit | eurasian_blue_tit,0.621 | 0.565 | 0.546
+visual_text_02,text,image,common_blackbird,a dark bird with a bright yellow beak perched on a branch,common_blackbird,0.328,1,1,common_blackbird | red_winged_blackbird | eurasian_blue_tit,0.328 | 0.288 | 0.260
+visual_text_02,text,video,common_blackbird,a dark bird with a bright yellow beak perched on a branch,common_cuckoo,0.266,0,1,common_cuckoo | eurasian_blue_tit | common_blackbird,0.266 | 0.263 | 0.261
+visual_text_03,text,text,eurasian_wren,a tiny brown bird with a short tail held upright,eurasian_wren,0.663,1,1,eurasian_wren | european_robin | common_cuckoo,0.663 | 0.643 | 0.635
+visual_text_03,text,image,eurasian_wren,a tiny brown bird with a short tail held upright,eurasian_wren,0.321,1,1,eurasian_wren | european_robin | common_blackbird,0.321 | 0.280 | 0.276
+visual_text_03,text,video,eurasian_wren,a tiny brown bird with a short tail held upright,eurasian_wren,0.303,1,1,eurasian_wren | eurasian_wren | eurasian_wren,0.303 | 0.300 | 0.296
+visual_text_04,text,text,common_cuckoo,a grey bird with a long tail and striped underside,common_cuckoo,0.621,1,1,common_cuckoo | common_cuckoo | common_blackbird,0.621 | 0.618 | 0.580
+visual_text_04,text,image,common_cuckoo,a grey bird with a long tail and striped underside,common_cuckoo,0.302,1,1,common_cuckoo | common_blackbird | red_winged_blackbird,0.302 | 0.292 | 0.272
+visual_text_04,text,video,common_cuckoo,a grey bird with a long tail and striped underside,common_cuckoo,0.292,1,1,common_cuckoo | eurasian_wren | eurasian_wren,0.292 | 0.267 | 0.261
+visual_text_05,text,text,eurasian_blue_tit,a colorful small garden bird with blue wings and a yellow belly,eurasian_blue_tit,0.609,1,1,eurasian_blue_tit | common_blackbird | eurasian_blue_tit,0.609 | 0.596 | 0.591
+visual_text_05,text,image,eurasian_blue_tit,a colorful small garden bird with blue wings and a yellow belly,eurasian_blue_tit,0.309,1,1,eurasian_blue_tit | eurasian_wren | red_winged_blackbird,0.309 | 0.264 | 0.263
+visual_text_05,text,video,eurasian_blue_tit,a colorful small garden bird with blue wings and a yellow belly,eurasian_blue_tit,0.271,1,1,eurasian_blue_tit | eurasian_blue_tit | common_cuckoo,0.271 | 0.264 | 0.249
+visual_text_06,text,text,red_winged_blackbird,a black wetland bird with vivid red patches on its shoulders,red_winged_blackbird,0.634,1,1,red_winged_blackbird | red_winged_blackbird | european_robin,0.634 | 0.612 | 0.581
+visual_text_06,text,image,red_winged_blackbird,a black wetland bird with vivid red patches on its shoulders,red_winged_blackbird,0.289,1,1,red_winged_blackbird | common_blackbird | eurasian_wren,0.289 | 0.252 | 0.242
+visual_text_06,text,video,red_winged_blackbird,a black wetland bird with vivid red patches on its shoulders,red_winged_blackbird,0.270,1,1,red_winged_blackbird | red_winged_blackbird | common_cuckoo,0.270 | 0.253 | 0.244
+new_robin_photo,image,image,european_robin,C:\Users\carlo\Downloads\robin_test.jpg,european_robin,0.770,1,1,european_robin | common_blackbird | eurasian_wren,0.770 | 0.723 | 0.713
+new_robin_photo,image,text,european_robin,C:\Users\carlo\Downloads\robin_test.jpg,european_robin,0.302,1,1,european_robin | european_robin | european_robin,0.302 | 0.271 | 0.260
+new_robin_photo,image,video,european_robin,C:\Users\carlo\Downloads\robin_test.jpg,european_robin,0.913,1,1,european_robin | common_blackbird | common_blackbird,0.913 | 0.745 | 0.733
+audio_text_01,text,audio,european_robin,"a clear, varied, high pitched melodic song of a small bird",common_blackbird,0.439,0,0,common_blackbird | common_blackbird | common_blackbird,0.439 | 0.438 | 0.422
+audio_text_02,text,audio,common_blackbird,a beautiful flute like bird song with rich whistles at sunrise,common_blackbird,0.488,1,1,common_blackbird | common_blackbird | common_blackbird,0.488 | 0.475 | 0.466
+audio_text_03,text,audio,eurasian_wren,a rapid loud birdsong with repeated sharp rattling trills,common_blackbird,0.529,0,0,common_blackbird | common_cuckoo | common_cuckoo,0.529 | 0.527 | 0.525
+audio_text_04,text,audio,common_cuckoo,"a bird repeating two hollow notes, cuck oo, cuck oo",red_winged_blackbird,0.324,0,0,red_winged_blackbird | common_blackbird | common_blackbird,0.324 | 0.316 | 0.281
+audio_text_05,text,audio,eurasian_blue_tit,short high pitched repeated calls and chirps in the trees,common_blackbird,0.460,0,0,common_blackbird | common_blackbird | red_winged_blackbird,0.460 | 0.423 | 0.384
+audio_text_06,text,audio,red_winged_blackbird,a harsh buzzy gurgling bird call from a marsh,common_blackbird,0.343,0,1,common_blackbird | common_blackbird | red_winged_blackbird,0.343 | 0.272 | 0.271
+new_blackbird_audio_15s,audio,audio,common_blackbird,C:\Users\carlo\Downloads\blackbird_test_short.wav (15.0s),common_blackbird,0.931,1,1,common_blackbird | common_blackbird | eurasian_wren,0.931 | 0.903 | 0.897

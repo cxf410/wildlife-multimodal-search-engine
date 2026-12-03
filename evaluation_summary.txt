@@ -1,0 +1,22 @@
+Wildlife Multimodal Search Engine - Exploratory Evaluation
+=======================================================
+Test cases (modality-specific rankings): 28
+
+Top-1 and Top-3 hit rates (expected species among retrieved results):
+  audio -> audio: Top-1 1/1 (100.0%), Top-3 1/1 (100.0%)
+  image -> image: Top-1 1/1 (100.0%), Top-3 1/1 (100.0%)
+  image -> text: Top-1 1/1 (100.0%), Top-3 1/1 (100.0%)
+  image -> video: Top-1 1/1 (100.0%), Top-3 1/1 (100.0%)
+  text -> audio: Top-1 1/6 (16.7%), Top-3 2/6 (33.3%)
+  text -> image: Top-1 5/6 (83.3%), Top-3 6/6 (100.0%)
+  text -> text: Top-1 6/6 (100.0%), Top-3 6/6 (100.0%)
+  text -> video: Top-1 4/6 (66.7%), Top-3 6/6 (100.0%)
+
+IMPORTANT LIMITATIONS:
+- Exploratory checks only: just six species and very few records.
+- Source texts and prompts describe the same species. No independent held-out training/test set.
+- A Top-3 hit among just six species does not imply high real-world performance.
+- Multiple audio segments or video frames can originate from the same recording.
+- CLIP and CLAP cosine similarity scores are NOT directly comparable.
+- The new-file tests assume the external image is a robin and audio is a blackbird.
+- No data, embeddings or ChromaDB index were modified.
