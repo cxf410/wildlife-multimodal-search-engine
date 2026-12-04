@@ -58,7 +58,7 @@ The application usually opens at `http://localhost:8501`. It supports text, imag
 
 ## 6. Evaluation
 
-The published evaluation results were collected on the **original 52-record index**, before new files were added through Streamlit. The evaluation scripts and summary are in `scripts/evaluate_project.py` and `evaluation/`.
+The published evaluation results were collected on the **original 52-record index**, before new files were added through Streamlit.The evaluation script is available at `scripts/evaluate_project.py`. The published results are stored in the main repository folder as `search_evaluation.csv` and `evaluation_summary.txt`.
 
 For the two additional tests, I used an external European robin photograph and a 15-second common blackbird recording. These test files are not part of the repository. A local re-run with different external files may give different results. The evaluation was exploratory, not a large independent benchmark.
 
